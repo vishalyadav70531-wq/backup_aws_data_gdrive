@@ -7,12 +7,12 @@ import sys
 
 # --- CONFIGURATION ---
 # Note: AWS par shift karte waqt in paths ko Linux format (jaise /home/ubuntu/...) mein badal dena
-NIFTY_DATA_DIR = r"F:\backup_aws_gdrive\nifty_data"
-MCX_DATA_DIR = r"F:\backup_aws_gdrive\mcx_data"
-BACKUP_DIR = r"F:\backup_aws_gdrive\temp_backups"
+NIFTY_DATA_DIR = r"/home/ec2-user/nifty-logger/data"
+MCX_DATA_DIR = r"/home/ec2-user/Mcx_option_book/raw_wide_matrix/2026-07-22"
+BACKUP_DIR = r"/home/ec2-user/backup_aws_data_gdrive"
 
 RCLONE_REMOTE = "datatransferdrive:MarketDataBackups"
-RCLONE_PATH = r"C:\Users\vishal\AppData\Local\Microsoft\WinGet\Packages\Rclone.Rclone_Microsoft.Winget.Source_8wekyb3d8bbwe\rclone-v1.74.4-windows-amd64\rclone.exe"
+RCLONE_PATH = r"rclone"
 
 def compress_folder_max(source_dir, output_filename):
     if not os.path.exists(source_dir):
